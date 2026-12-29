@@ -49,3 +49,7 @@ Paste or attach a draft and ask, for example:
 ## Credit
 
 The pattern list is adapted from Wikipedia's [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), whose text is available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Wikipedia-only signs were removed, and advice for academic work was added.
+
+## License
+
+[MIT](LICENSE), except `academic-draft-check/references/formulaic-patterns.md`, which is adapted from Wikipedia and is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

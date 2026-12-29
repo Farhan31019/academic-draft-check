@@ -52,3 +52,7 @@ These should always be fixed before submission:
 ## Not reliable signs
 
 Do not flag these as AI-sounding: perfect grammar, formal or academic prose, plain or "robotic" prose, mixed register, transition words alone, or missing sources. A missing source is still an evidence problem.
+
+## License
+
+This file is adapted from Wikipedia and is available under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
